@@ -1,0 +1,1 @@
+Player Two (P2) is positioned on the right side of the screen.

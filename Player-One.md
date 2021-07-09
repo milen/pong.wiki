@@ -1,0 +1,1 @@
+Player One (P1) is positioned on the left side of the screen.

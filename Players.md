@@ -1,0 +1,1 @@
+This section describes the abilities and design features for all players.
